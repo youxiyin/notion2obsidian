@@ -1,0 +1,8 @@
+{
+  "name": "notion2obsidian",
+  "slug": "notion2obsidian",
+  "version": "1.0.0",
+  "description": "一键将 Notion 导出包转换为 Obsidian vault 的迁移工具",
+  "author": "Wave",
+  "license": "MIT"
+}
