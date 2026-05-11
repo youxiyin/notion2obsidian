@@ -1,33 +1,29 @@
 # Notion → Obsidian 迁移助手
 
+[![GitHub](https://img.shields.io/badge/GitHub-youxiyin/notion2obsidian-blue?logo=github)](https://github.com/youxiyin/notion2obsidian)
+[![Python](https://img.shields.io/badge/python-3.8%2B-green)](https://python.org)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 一键将 Notion 导出包（Markdown & CSV）转换为 Obsidian vault。
 
-## 快速开始
-
 ```bash
-# 交互式引导（推荐首次使用）
-python3 notion2obsidian.py --guide
+# 一键安装
+curl -sL https://raw.githubusercontent.com/youxiyin/notion2obsidian/main/scripts/install.sh | bash
+
+# 交互式引导（推荐）
+notion2obsidian.py --guide
 
 # 或直接迁移：
 python3 notion2obsidian.py ~/Downloads/Notion-Export.zip -o ~/obsidian-vault
 
+**前置条件：** Python 3.8+，零外部依赖。
+
+```bash
 # 先预览效果（不写文件）
 python3 notion2obsidian.py ~/Downloads/Notion-Export.zip --dry-run
 ```
 
-**前置条件：** Python 3.8+，零外部依赖，无需 `pip install`。
-
-### 一键安装（推荐）
-
-```bash
-curl -sL https://raw.githubusercontent.com/PROJECT/notion2obsidian/main/scripts/install.sh | bash
-
-# 安装后使用：
-notion2obsidian.py --guide
-```
-
-或直接交给 AI Agent：
-> 帮我安装 Notion→Obsidian 迁移工具
+## 快速开始
 
 ## 功能
 

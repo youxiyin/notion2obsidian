@@ -61,11 +61,11 @@ SOURCE="${PROJECT_DIR}/notion2obsidian.py"
 
 if [ ! -f "$SOURCE" ]; then
     echo -e "${YELLOW}⚠️  本地未找到，尝试从 GitHub 下载...${NC}"
-    GH_URL="https://raw.githubusercontent.com/YOUR_USER/notion2obsidian/main/notion2obsidian.py"
+    GH_URL="https://raw.githubusercontent.com/youxiyin/notion2obsidian/main/notion2obsidian.py"
     SOURCE="/tmp/notion2obsidian.py"
     if ! curl -sL --fail "$GH_URL" -o "$SOURCE"; then
         echo -e "${RED}❌ 下载失败，请检查网络或手动下载。${NC}"
-        echo "   项目地址: https://github.com/YOUR_USER/notion2obsidian"
+        echo "   项目地址: https://github.com/youxiyin/notion2obsidian"
         exit 1
     fi
 fi
